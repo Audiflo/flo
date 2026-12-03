@@ -3,10 +3,10 @@ type: concept
 title: "JavaScript API"
 source: "https://audiflo.github.io/flo/javascript-api/"
 path: /javascript-api/
-updated: 2026-11-30
+updated: 2026-12-03
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-30T15:18:07.918Z"
+  generated_at: "2026-12-03T21:06:03.200Z"
 ---
 # JavaScript API
 

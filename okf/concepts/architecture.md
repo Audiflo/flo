@@ -3,10 +3,10 @@ type: concept
 title: Architecture
 source: "https://audiflo.github.io/flo/architecture/"
 path: /architecture/
-updated: 2026-11-30
+updated: 2026-12-03
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-30T15:18:07.916Z"
+  generated_at: "2026-12-03T21:06:03.197Z"
 ---
 # Architecture
 
