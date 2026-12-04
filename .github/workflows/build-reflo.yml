@@ -67,7 +67,7 @@ jobs:
           retention-days: 7
 
   build-cli-arm:
-    name: Build CLI (macOS ARM64)
+    name: Build CLI (macos-arm64)
     runs-on: macos-latest
     permissions:
       id-token: write
