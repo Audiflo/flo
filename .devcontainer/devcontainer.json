@@ -6,7 +6,7 @@
       "version": "24"
     },
     "ghcr.io/devcontainers/features/python:1": {
-      "version": "3.14"
+      "version": "3.15"
     }
   },
   "customizations": {
