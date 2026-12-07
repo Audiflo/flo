@@ -665,7 +665,7 @@ checksum = "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f"
 [[package]]
 name = "symphonia"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
  "once_cell",
  "symphonia-bundle-flac",
@@ -687,7 +687,7 @@ dependencies = [
 [[package]]
 name = "symphonia-bundle-flac"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
  "log",
  "symphonia-common",
@@ -698,7 +698,7 @@ dependencies = [
 [[package]]
 name = "symphonia-bundle-mp3"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
  "log",
  "num-traits",
@@ -709,7 +709,7 @@ dependencies = [
 [[package]]
 name = "symphonia-codec-aac"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
  "log",
  "num-traits",
@@ -721,7 +721,7 @@ dependencies = [
 [[package]]
 name = "symphonia-codec-adpcm"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
  "log",
  "symphonia-core",
@@ -730,7 +730,7 @@ dependencies = [
 [[package]]
 name = "symphonia-codec-alac"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
  "log",
  "symphonia-common",
@@ -740,7 +740,7 @@ dependencies = [
 [[package]]
 name = "symphonia-codec-pcm"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
  "log",
  "symphonia-core",
@@ -749,9 +749,8 @@ dependencies = [
 [[package]]
 name = "symphonia-codec-vorbis"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
- "hashbrown",
  "log",
  "num-traits",
  "symphonia-common",
@@ -761,7 +760,7 @@ dependencies = [
 [[package]]
 name = "symphonia-common"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
  "log",
  "symphonia-core",
@@ -770,7 +769,7 @@ dependencies = [
 [[package]]
 name = "symphonia-core"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -786,7 +785,7 @@ dependencies = [
 [[package]]
 name = "symphonia-format-caf"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
  "log",
  "symphonia-common",
@@ -796,9 +795,8 @@ dependencies = [
 [[package]]
 name = "symphonia-format-isomp4"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
- "hashbrown",
  "log",
  "symphonia-common",
  "symphonia-core",
@@ -808,9 +806,8 @@ dependencies = [
 [[package]]
 name = "symphonia-format-mkv"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
- "hashbrown",
  "log",
  "num-traits",
  "once_cell",
@@ -821,7 +818,7 @@ dependencies = [
 [[package]]
 name = "symphonia-format-ogg"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
  "log",
  "num-traits",
@@ -833,10 +830,9 @@ dependencies = [
 [[package]]
 name = "symphonia-format-riff"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
  "extended",
- "hashbrown",
  "log",
  "symphonia-core",
  "symphonia-metadata",
@@ -845,9 +841,8 @@ dependencies = [
 [[package]]
 name = "symphonia-metadata"
 version = "0.6.1"
-source = "git+https://github.com/NellowTCS/Symphonia?branch=main#8250dd548faa33bdda27cf51053120cfea7a7ca7"
+source = "git+https://github.com/NellowTCS/Symphonia?branch=main#57c8f4a0ce2fb45e540550cceb634420f1e67523"
 dependencies = [
- "hashbrown",
  "log",
  "once_cell",
  "regex",
