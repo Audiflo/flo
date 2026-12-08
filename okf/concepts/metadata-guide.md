@@ -6,7 +6,7 @@ path: /metadata-guide/
 updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:31:17.334Z"
+  generated_at: "2026-12-08T07:50:35.681Z"
 ---
 # Metadata Guide
 

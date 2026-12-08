@@ -6,7 +6,7 @@ path: /cli-reference/
 updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:31:17.330Z"
+  generated_at: "2026-12-08T07:50:35.678Z"
 ---
 # CLI Reference
 

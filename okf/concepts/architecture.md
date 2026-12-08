@@ -6,7 +6,7 @@ path: /architecture/
 updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:31:17.329Z"
+  generated_at: "2026-12-08T07:50:35.677Z"
 ---
 # Architecture
 
