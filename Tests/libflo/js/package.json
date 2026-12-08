@@ -11,7 +11,7 @@
   "devDependencies": {
     "jest": "^30.5.1",
     "jest-environment-jsdom": "^30.5.1",
-    "@testing-library/jest-dom": "^7.0.1"
+    "@testing-library/jest-dom": "^8.0.0"
   },
   "dependencies": {
     "@audiflo/libflo": "file:../../../Build/crates/libflo/pkg"
