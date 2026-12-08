@@ -3,10 +3,10 @@ type: concept
 title: "Streaming Decoder"
 source: "https://audiflo.github.io/flo/streaming/"
 path: /streaming/
-updated: 2026-12-03
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T23:43:32.023Z"
+  generated_at: "2026-12-08T07:31:17.335Z"
 ---
 # Streaming Decoder
 

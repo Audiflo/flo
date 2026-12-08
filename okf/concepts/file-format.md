@@ -3,10 +3,10 @@ type: concept
 title: "File Format Specification"
 source: "https://audiflo.github.io/flo/file-format/"
 path: /file-format/
-updated: 2026-12-03
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T23:43:32.021Z"
+  generated_at: "2026-12-08T07:31:17.331Z"
 ---
 # File Format Specification
 

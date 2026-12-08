@@ -3,10 +3,10 @@ type: concept
 title: "No-std and WebAssembly"
 source: "https://audiflo.github.io/flo/no-std/"
 path: /no-std/
-updated: 2026-12-03
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T23:43:32.023Z"
+  generated_at: "2026-12-08T07:31:17.334Z"
 ---
 # No-std and WebAssembly
 

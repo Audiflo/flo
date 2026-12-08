@@ -3,10 +3,10 @@ type: concept
 title: "CLI Reference"
 source: "https://audiflo.github.io/flo/cli-reference/"
 path: /cli-reference/
-updated: 2026-12-03
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T23:43:32.021Z"
+  generated_at: "2026-12-08T07:31:17.330Z"
 ---
 # CLI Reference
 
