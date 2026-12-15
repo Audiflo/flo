@@ -3,10 +3,10 @@ type: concept
 title: "Getting Started"
 source: "https://audiflo.github.io/flo/getting-started/"
 path: /getting-started/
-updated: 2026-12-08
+updated: 2026-12-15
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T08:06:07.974Z"
+  generated_at: "2026-12-15T03:17:44.495Z"
 ---
 # Getting Started
 

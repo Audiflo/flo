@@ -4,7 +4,7 @@
 
 ---
 
-## [Architecture](https://audiflo.github.io/flo/architecture/)
+## [Architecture](https://audiflo.github.io/flo/architecture/) (Architecture)
 
 # Architecture
 
@@ -49,7 +49,7 @@ not a runtime library and is not published.
 
 ---
 
-## [CLI Reference](https://audiflo.github.io/flo/cli-reference/)
+## [CLI Reference](https://audiflo.github.io/flo/cli-reference/) (Cli Reference)
 
 # CLI Reference
 
@@ -309,7 +309,7 @@ fi
 
 ---
 
-## [File Format Specification](https://audiflo.github.io/flo/file-format/)
+## [File Format Specification](https://audiflo.github.io/flo/file-format/) (File Format)
 
 # File Format Specification
 
@@ -614,7 +614,7 @@ kaitai-struct-compiler -t javascript flo_audio.ksy
 
 ---
 
-## [Getting Started](https://audiflo.github.io/flo/getting-started/)
+## [Getting Started](https://audiflo.github.io/flo/getting-started/) (Getting Started)
 
 # Getting Started
 
@@ -830,7 +830,7 @@ Apache-2.0. See [LICENSE](../LICENSE) for details.
 
 ---
 
-## [JavaScript API](https://audiflo.github.io/flo/javascript-api/)
+## [JavaScript API](https://audiflo.github.io/flo/javascript-api/) (Javascript API)
 
 # JavaScript API
 
@@ -1213,7 +1213,7 @@ Common errors:
 
 ---
 
-## [Metadata Guide](https://audiflo.github.io/flo/metadata-guide/)
+## [Metadata Guide](https://audiflo.github.io/flo/metadata-guide/) (Metadata Guide)
 
 # Metadata Guide
 
@@ -1605,7 +1605,7 @@ reflo metadata song.flo --json
 
 ---
 
-## [No-std and WebAssembly](https://audiflo.github.io/flo/no-std/)
+## [No-std and WebAssembly](https://audiflo.github.io/flo/no-std/) (No Std)
 
 # No-std and WebAssembly
 
@@ -1650,7 +1650,7 @@ PCM samples.
 
 ---
 
-## [Rust API](https://audiflo.github.io/flo/rust-api/)
+## [Rust API](https://audiflo.github.io/flo/rust-api/) (Rust API)
 
 # Rust API
 
@@ -2035,7 +2035,7 @@ pub enum FloError {
 
 ---
 
-## [Streaming Decoder](https://audiflo.github.io/flo/streaming/)
+## [Streaming Decoder](https://audiflo.github.io/flo/streaming/) (Streaming)
 
 # Streaming Decoder
 

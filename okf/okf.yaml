@@ -1,11 +1,11 @@
-okf_version: 0.9.5
+okf_version: 1.0.0
 bundle:
   name: flo
   title: flo
   description: ""
   url: "https://audiflo.github.io/flo/"
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T08:06:07.976Z"
+  generated_at: "2026-12-15T03:17:44.496Z"
   default_type: concept
 stats:
   concepts: 10
@@ -17,6 +17,7 @@ concepts:
   - id: architecture
     type: concept
     title: Architecture
+    description: ""
     path: /architecture/
     file: concepts/architecture.md
     locale: ""
@@ -25,6 +26,7 @@ concepts:
   - id: cli-reference
     type: concept
     title: "CLI Reference"
+    description: ""
     path: /cli-reference/
     file: concepts/cli-reference.md
     locale: ""
@@ -33,6 +35,7 @@ concepts:
   - id: file-format
     type: concept
     title: "File Format Specification"
+    description: ""
     path: /file-format/
     file: concepts/file-format.md
     locale: ""
@@ -41,6 +44,7 @@ concepts:
   - id: getting-started
     type: concept
     title: "Getting Started"
+    description: ""
     path: /getting-started/
     file: concepts/getting-started.md
     locale: ""
@@ -49,6 +53,7 @@ concepts:
   - id: root
     type: concept
     title: "flo Documentation"
+    description: ""
     path: /
     file: concepts/root.md
     locale: ""
@@ -57,6 +62,7 @@ concepts:
   - id: javascript-api
     type: concept
     title: "JavaScript API"
+    description: ""
     path: /javascript-api/
     file: concepts/javascript-api.md
     locale: ""
@@ -65,6 +71,7 @@ concepts:
   - id: metadata-guide
     type: concept
     title: "Metadata Guide"
+    description: ""
     path: /metadata-guide/
     file: concepts/metadata-guide.md
     locale: ""
@@ -73,6 +80,7 @@ concepts:
   - id: no-std
     type: concept
     title: "No-std and WebAssembly"
+    description: ""
     path: /no-std/
     file: concepts/no-std.md
     locale: ""
@@ -81,6 +89,7 @@ concepts:
   - id: rust-api
     type: concept
     title: "Rust API"
+    description: ""
     path: /rust-api/
     file: concepts/rust-api.md
     locale: ""
@@ -89,6 +98,7 @@ concepts:
   - id: streaming
     type: concept
     title: "Streaming Decoder"
+    description: ""
     path: /streaming/
     file: concepts/streaming.md
     locale: ""

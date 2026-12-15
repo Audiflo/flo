@@ -6,60 +6,70 @@
       "title": "Architecture",
       "url": "https://audiflo.github.io/flo/architecture/",
       "description": "",
+      "section": "Architecture",
       "priority": "medium"
     },
     {
       "title": "CLI Reference",
       "url": "https://audiflo.github.io/flo/cli-reference/",
       "description": "",
+      "section": "Cli Reference",
       "priority": "medium"
     },
     {
       "title": "File Format Specification",
       "url": "https://audiflo.github.io/flo/file-format/",
       "description": "",
+      "section": "File Format",
       "priority": "medium"
     },
     {
       "title": "Getting Started",
       "url": "https://audiflo.github.io/flo/getting-started/",
       "description": "",
+      "section": "Getting Started",
       "priority": "medium"
     },
     {
       "title": "flo Documentation",
       "url": "https://audiflo.github.io/flo/",
       "description": "",
+      "section": null,
       "priority": "high"
     },
     {
       "title": "JavaScript API",
       "url": "https://audiflo.github.io/flo/javascript-api/",
       "description": "",
+      "section": "Javascript API",
       "priority": "medium"
     },
     {
       "title": "Metadata Guide",
       "url": "https://audiflo.github.io/flo/metadata-guide/",
       "description": "",
+      "section": "Metadata Guide",
       "priority": "medium"
     },
     {
       "title": "No-std and WebAssembly",
       "url": "https://audiflo.github.io/flo/no-std/",
       "description": "",
+      "section": "No Std",
       "priority": "medium"
     },
     {
       "title": "Rust API",
       "url": "https://audiflo.github.io/flo/rust-api/",
       "description": "",
+      "section": "Rust API",
       "priority": "medium"
     },
     {
       "title": "Streaming Decoder",
       "url": "https://audiflo.github.io/flo/streaming/",
       "description": "",
+      "section": "Streaming",
       "priority": "medium"
     }
   ]
